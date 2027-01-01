@@ -1,7 +1,7 @@
 {
   "product": "dalmong",
-  "version": "1.3.3",
-  "url": "https://raw.githubusercontent.com/BlackHun1986/byeolmong-firmware/main/dalmong/firmware/dalmong-v1.3.3.bin",
-  "size": 2263328,
-  "sha256": "cfd5bb74d3acadb72f1da26bdb4519aafe2927ed9a3d81638a727278285f1b37"
+  "version": "1.3.4",
+  "url": "https://raw.githubusercontent.com/BlackHun1986/byeolmong-firmware/main/dalmong/firmware/dalmong-v1.3.4.bin",
+  "size": 2266896,
+  "sha256": "d499cf20f7a5355e767b594b8f3aa8d9cd5c4518a396628c9cb56fe1693a3bb9"
 }
