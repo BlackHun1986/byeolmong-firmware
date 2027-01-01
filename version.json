@@ -1,7 +1,7 @@
 {
   "product": "byeolmong",
-  "version": "1.3.0",
-  "url": "https://raw.githubusercontent.com/BlackHun1986/byeolmong-firmware/main/firmware/byeolmong-v1.3.0.bin",
-  "size": 2302208,
-  "sha256": "2ef5777c8f7797bf55837afb48289cd8284c5f05035c84d864749f5787306320"
+  "version": "1.3.1",
+  "url": "https://raw.githubusercontent.com/BlackHun1986/byeolmong-firmware/main/firmware/byeolmong-v1.3.1.bin",
+  "size": 2306848,
+  "sha256": "87e5f98ba874acde0d1362505d42f2cbb4a15f15ecc347b3ca2adf904947967f"
 }
